@@ -1,0 +1,12 @@
+D:\Project\WebAPI\EmployeeManagementAPI\publish\EmployeeManagementAPI.exe
+D:\Project\WebAPI\EmployeeManagementAPI\publish\appsettings.Development.json
+D:\Project\WebAPI\EmployeeManagementAPI\publish\appsettings.json
+D:\Project\WebAPI\EmployeeManagementAPI\publish\EmployeeManagementAPI.dll
+D:\Project\WebAPI\EmployeeManagementAPI\publish\EmployeeManagementAPI.deps.json
+D:\Project\WebAPI\EmployeeManagementAPI\publish\EmployeeManagementAPI.runtimeconfig.json
+D:\Project\WebAPI\EmployeeManagementAPI\publish\EmployeeManagementAPI.pdb
+D:\Project\WebAPI\EmployeeManagementAPI\publish\Microsoft.AspNetCore.OpenApi.dll
+D:\Project\WebAPI\EmployeeManagementAPI\publish\Microsoft.OpenApi.dll
+D:\Project\WebAPI\EmployeeManagementAPI\publish\Swashbuckle.AspNetCore.Swagger.dll
+D:\Project\WebAPI\EmployeeManagementAPI\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Project\WebAPI\EmployeeManagementAPI\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
