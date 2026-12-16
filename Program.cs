@@ -23,6 +23,6 @@ app.UseAuthorization();
 app.MapControllers();
 
 // Redirect root URL to Swagger
-//app.MapGet("/", () => Results.Redirect("/swagger"));
+app.MapGet("/", () => Results.Redirect("/swagger"));
 
 app.Run();
